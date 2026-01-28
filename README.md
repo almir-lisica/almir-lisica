@@ -1,16 +1,15 @@
-## Hi there 👋
+ # Hi, I'm Almir – Technical Growth & Product Lead 🚀
 
-<!--
-**almir-lisica/almir-lisica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I bridge the gap between high-level growth strategy and technical implementation. My focus is on scaling AI-driven products and automating complex business engines.
 
-Here are some ideas to get you started:
+### 🛠 Technical Skillset
+- **AI & Automation:** Building growth loops using LLMs, APIs, and No-Code/Low-Code.
+- **Product Strategy:** Expertise in Market Expansion (DACH) and Product-Led Growth.
+- **Fintech Background:** Experience in scaling infrastructure at Solaris (Unicorn).
+- **Data & Dev:** API Integration, Prompt Engineering, SQL, and Python for automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 Current Focus
+- Scaling technical products.
+
+---
+📫 **Connect with me:** [almirlisica.com]
