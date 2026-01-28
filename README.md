@@ -12,4 +12,4 @@ I bridge the gap between high-level growth strategy and technical implementation
 - Scaling technical products.
 
 ---
-📫 **Connect with me:** [almirlisica.com]
+📫 **Connect with me:** [almirlisica.com](https://almirlisica.com)
